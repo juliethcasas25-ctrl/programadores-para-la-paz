@@ -1,0 +1,4 @@
+Es importante que los proyectos de software mantengan un registro de cambios usando herramientas como Git porque permite organizar mejor el trabajo y guardar cada modificación realizada.
+Gracias a Git, los desarrolladores pueden regresar a versiones anteriores si ocurre un error y también trabajar en equipo de manera más segura. Además, ayuda a mantener la trazabilidad del proyecto, permitiendo saber quién hizo cambios y cuándo fueron realizados.
+Git facilita la colaboración y evita la pérdida de información importante. También permite publicar y respaldar los proyectos en plataformas como GitHub. Por estas razones, 
+Git es una herramienta fundamental en el desarrollo de software.
